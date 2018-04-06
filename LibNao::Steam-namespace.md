@@ -2,7 +2,7 @@ This namespace contains various utlity function related to Steam.
 
 - `QString getSteamPath()`
 
-  Reads the Windows registry to get the installation path of Steam. Returns an empty string if no registry is found.
+  Reads the Windows registry to get the installation path of Steam. Returns an empty string if no registry entry is found.
 
 - `QStringList getSteamInstallFolders()` 
 
