@@ -1,7 +1,7 @@
 Welcome to the libnao wiki! Here you'll find the documentation on the various functions libnao provides.
 
 ### [LibNao namespace](LibNao-namespace)
-- [Utils namespace]() - Miscellaneous utility functions.
+- [Utils namespace](LibNao::Utils-namespace) - Miscellaneous utility functions.
 - [Steam namespace]() - Utility functions related to Steam specifically.
 
 ### [Classes]()
