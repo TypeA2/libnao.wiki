@@ -8,199 +8,143 @@ This class provides lots of utilities for reading data from files, and some stat
 		<tbody>
 			<tr>
 				<td align="right">&nbsp;</td>
-				<td>
-					<a href="#constructor-1">NaoFileReader</a>(
-					QString infile)
-				</td>
+				<td>NaoFileReader(QString infile)</td>
+				<td>Constructor from a file path</td>
 			</tr>
 			<tr>
 				<td align="right">&nbsp;</td>
-				<td>
-					<a href="#constructor-2">NaoFileReader</a>
-					(QIODevice* device)
-				</td>
+				<td>NaoFileReader(QIODevice* device, QString filename = QString())</td>
+				<td>Constructor from an existing <code>QIODevice*</code> with the possiblity for a specified filename</td>
 			</tr>
 			<tr>
 				<td align="right">QString</td>
-				<td>
-					<a href="#getfilename">getFileName</a>
-					() const
-				</td>
+				<td>getFileName() const</td>
+				<td>Returns the supplied filename</td>
 			</tr>
 			<tr>
 				<td align="right">QIODevice*</td>
-				<td>
-					<a href="#getdevice">getDevice</a>
-					() const
-				</td>
+				<td>getDevice() const</td>
+				<td>Returns the <code>QIODevice*</code> used by this instance of the class</td>
 			</tr>
 			<tr>
 				<td align="right">QString</td>
-				<td>
-					<a href="#fourcc">fourCC</a>
-					() const
-				</td>
+				<td>fourCC() const</td>
+				<td>Returns the first 4 bytes of the file as a string</td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#pos">pos</a>
-					() const
-				</td>
+				<td>pos() const</td>
+				<td>Returns the position of the file pointer relative to the start of the file</td>
 			</tr>
 			<tr>
 				<td align="right">QByteAray</td>
-				<td>
-					<a href="#read">read</a>
-					(qint64 n)
-				</td>
+				<td>read(qint64 n)</td>
+				<td>Reads and returns <code>n</code> bytes</td>
 			</tr>
 			<tr>
 				<td align="right">bool</td>
-				<td>
-					<a href="#seekrel">seekRel</a>
-					(qint64 p)
-				</td>
+				<td>seekRel(qint64 p)</td>
+				<td>Seeks relative to the current position. Seeks backwards if <code>p < 0</code> and forwards if <code>p > 0</code></code></td>
 			</tr>
 			<tr>
 				<td align="right">bool</td>
-				<td>
-					<a href="#seek">seek</a>
-					(qint64 p)
-				</td>
+				<td>seek(qint64 p)</td>
+				<td>Seeks relative to the start of the file</td>
 			</tr>
 			<tr>
 				<td align="right">quint8</td>
-				<td>
-					<a href="#readuchar">readUChar</a>
-					()
-				</td>
+				<td>readUChar()</td>
+				<td>Reads and returns an <code>unsigned char</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint8</td>
-				<td>
-				<a href="#readchar">readChar</a>
-				()
-			</td>
+				<td>readChar()</td>
+				<td>Reads and returns a <code>signed char</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortle">readUShortLE</a>
-					()
-				</td>
+				<td>readUShortLE()</td>
+				<td>Reads and returns an <code>unsigned short</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortbe">readUShortBE</a>
-					()
-				</td>
+				<td>readUShortBE()</td>
+				<td>Reads and returns an <code>unsigned short</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortle">readShortLE</a>
-					()
-				</td>
+				<td>readShortLE()</td>
+				<td>Reads and returns a <code>short</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortbe">readShortBE</a>
-					()
-				</td>
+				<td>readShortBE()</td>
+				<td>Reads and returns a <code>short</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintle">readUIntLE</a>
-					()
-				</td>
+				<td>readUIntLE()</td>
+				<td>Reads and returns an <code>unsigned int</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintbe">readUIntBE</a>
-					()
-				</td>
+				<td>readUIntBE()</td>
+				<td>Reads and returns an <code>unsigned int</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintle">readIntLE</a>
-					()
-				</td>
+				<td>readIntLE()</td>
+				<td>Reads and returns a <code>int</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintbe">readIntBE</a>
-					()
-				</td>
+				<td>readIntBE()</td>
+				<td>Reads and returns a <code>int</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongle">readULongLE</a>
-					()
-				</td>
+				<td>readULongLE()</td>
+				<td>Reads and returns an <code>unsigned long</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongbe">readULongBE</a>
-					()
-				</td>
+				<td>readULongBE()</td>
+				<td>Reads and returns an <code>unsigned long</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongle">readLongLE</a>
-					()
-				</td>
+				<td>readLongLE()</td>
+				<td>Reads and returns a <code>long</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongbe">readLongBE</a>
-					()
-				</td>
+				<td>readLongBE()</td>
+				<td>Reads and returns a <code>long</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatle">readFloatLE</a>
-					()
-				</td>
+				<td>readFloatLE()</td>
+				<td>Reads and returns a <code>float</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatbe">readFloatBE</a>
-					()
-				</td>
+				<td>readFloatBE()</td>
+				<td>Reads and returns a <code>float</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublele">readDoubleLE</a>
-					()
-				</td>
+				<td>readDoubleLE()</td>
+				<td>Reads and returns a <code>double</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublebe">readDoubleBE</a>
-					()
-				</td>
+				<td>readDoubleBE()</td>
+				<td>Reads and returns a <code>double</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">QString</td>
-				<td>
-					<a href="#readstring">readString</a>
-					()
-				</td>
+				<td>readString()</td>
+				<td>Reads individuals <code>char</code>s up to and including the first <code>\0</code> character and returns the read byes as a string</td>
 			</tr>
 		</tbody>
 	</table>
@@ -214,227 +158,163 @@ This class provides lots of utilities for reading data from files, and some stat
 		<tbody>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortle-s1">readUShortLE</a>
-					(char b[2])
-				</td>
+				<td>readUShortLE(char b[2])</td>
+				<td>Returns <code>b</code> as an <code>unsigned short</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortle-s2">readUShortLE</a>
-					(uchar b[2])
-				</td>
+				<td>readUShortLE(uchar b[2])</td>
+				<td>Overlaod for <code>readUShortLE(char b[2])</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortbe-s1">readUShortBE</a>
-					(char b[2])
-				</td>
+				<td>readUShortBE(char b[2])</td>
+				<td>Returns <code>b</code> as an <code>unsigned short</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint16</td>
-				<td>
-					<a href="#readushortbe-s2">readUShortBE</a>
-					(uchar b[2])
-				</td>
+				<td>readUShortBE(uchar b[2])</td>
+				<td>Overload for <code>readUShortBE(char b[2])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortle-s1">readShortLE</a>
-					(char b[2])
-				</td>
+				<td>readShortLE(char b[2])</td>
+				<td>Returns <code>b</code> as a <code>short</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortle-s2">readShortLE</a>
-					(uchar b[2])
-				</td>
+				<td>readShortLE(uchar b[2])</td>
+				<td>Overload for <code>readShortLE(char b[2])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortBe-s1">readShortBE</a>
-					(char b[2])
-				</td>
+				<td>readShortBE(char b[2])</td>
+				<td>Returns <code>b</code> as a <code>short</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint16</td>
-				<td>
-					<a href="#readshortBe-s2">readShortBE</a>
-					(uchar b[2])
-				</td>
+				<td>readShortBE(uchar b[2])</td>
+				<td>Overload fo <code>readShortBE(char b[2])</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintle-s1">readUIntLE</a>
-					(char b[4])
-				</td>
+				<td>readUIntLE(char b[4])</td>
+				<td>Returns <code>b</code> as an <code>unsigned int</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintle-s2">readUIntLE</a>
-					(uchar b[4])
-				</td>
+				<td>readUIntLE(uchar b[4])</td>
+				<td>Overload for <code>readUIntLE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintbe-s1">readUIntBE</a>
-					(char b[4])
-				</td>
+				<td>readUIntBE(char b[4])</td>
+				<td>Returns <code>b</code> as an <code>unsigned int</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint32</td>
-				<td>
-					<a href="#readuintbe-s2">readUIntBE</a>
-					(uchar b[4])
-				</td>
+				<td>readUIntBE(uchar b[4])</td>
+				<td>Overload for <code>readUIntBE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintle-s1">readIntLE</a>
-					(char b[4])
-				</td>
+				<td>readIntLE(char b[4])</td>
+				<td>Returns <code>b</code> as a <code>int</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintle-s2">readIntLE</a>
-					(uchar b[4])
-				</td>
+				<td>readIntLE(uchar b[4])</td>
+				<td>Overload for <code>readIntLE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintbe-s1">readIntBE</a>
-					(char b[4])
-				</td>
+				<td>readIntBE(char b[4])</td>
+				<td>Returns <code>b</code> as a <code>int</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint32</td>
-				<td>
-					<a href="#readintbe-s2">readIntBE</a>
-					(uchar b[4])
-				</td>
+				<td>readIntBE(uchar b[4])</td>
+				<td>Overload for <code>readIntBE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongle-s1">readULongLE</a>
-					(char b[8])
-				</td>
+				<td>readULongLE(char b[8])</td>
+				<td>Returns <code>b</code> as an <code>unsigned long</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongle-s2">readULongLE</a>
-					(uchar b[8])
-				</td>
+				<td>readULongLE(uchar b[8])</td>
+				<td>Overload for <code>readULongLE(char b[8])</code></td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongbe-s1">readULongBE</a>
-					(char b[8])
-				</td>
+				<td>readULongBE(char b[8])</td>
+				<td>Returns <code>b</code> as an <code>unsigned long</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">quint64</td>
-				<td>
-					<a href="#readulongbe-s2">readULongBE</a>
-					(uchar b[8])
-				</td>
+				<td>readULongBE(uchar b[8])</td>
+				<td>Overload for <code>readULongBE(char b[8])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongle-s1">readLongLE</a>
-					(char b[8])
-				</td>
+				<td>readLongLE(char b[8])</td>
+				<td>Returns <code>b</code> as a <code>long</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongle-s2">readLongLE</a>
-					(uchar b[8])
-				</td>
+				<td>readLongLE(uchar b[8])</td>
+				<td>Overload for <code>readLongLE(char b[8])</code></td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongbe-s1">readLongBE</a>
-					(char b[8])
-				</td>
+				<td>readLongBE(char b[8])</td>
+				<td>Returns <code>b</code> as a <code>long</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">qint64</td>
-				<td>
-					<a href="#readlongbe-s2">readLongBE</a>
-					(uchar b[8])
-				</td>
+				<td>readLongBE(uchar b[8])</td>
+				<td>Overload for <code>readLongBE(char b[8])</code></td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatle-s1">readFloatLE</a>
-					(char b[4])
-				</td>
+				<td>readFloatLE(char b[4])</td>
+				<td>Returns <code>b</code> as a <code>float</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatle-s2">readFloatLE</a>
-					(uchar b[4])
-				</td>
+				<td>readFloatLE(uchar b[4])</td>
+				<td>Overload for <code>readFloatLE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatbe-s1">readFloatBE</a>
-					(char b[4])
-				</td>
+				<td>readFloatBE(char b[4])</td>
+				<td>Returns <code>b</code> as a <code>float</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">float</td>
-				<td>
-					<a href="#readfloatbe-s2">readFloatBE</a>
-					(uchar b[4])
-				</td>
+				<td>readFloatBE(uchar b[4])</td>
+				<td>Overload for <code>readFloatBE(char b[4])</code></td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublele-s1">readDoubleLE</a>
-					(char b[8])
-				</td>
+				<td>readDoubleLE(char b[8])</td>
+				<td>Returns <code>b</code> as a <code>double</code> in little-endian</td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublele-s2">readDoubleLE</a>
-					(uchar b[8])
-				</td>
+				<td>readDoubleLE(uchar b[8])</td>
+				<td>Overload for <code>readDoubleLE(char b[8])</code></td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublebe-s1">readDoubleBE</a>
-					(char b[8])
-				</td>
+				<td>readDoubleBE(char b[8])</td>
+				<td>Returns <code>b</code> as a <code>double</code> in big-endian</td>
 			</tr>
 			<tr>
 				<td align="right">double</td>
-				<td>
-					<a href="#readdoublebe-s2">readDoubleBE</a>
-					(uchar b[8])
-				</td>
+				<td>readDoubleBE(uchar b[8])</td>
+				<td>Overload for <code>readDoubleBE(char b[8])</code></td>
 			</tr>
 		</tbody>
 	</table>
@@ -444,16 +324,19 @@ This class provides lots of utilities for reading data from files, and some stat
 
 ## Description
 
-The NaoFileReader class provides various functions to read files. Most importantly, it adds the option to seek in the file relative to the current position, read strings (up to the first `\0` character), and functions to read signed and unsigned integers from 8 to 64 bits and `float` and `double` in little-endian and big-endian. The latter also have static variants to read from `char` and `uchar` arrays.
+The NaoFileReader class provides various functions to read files. The constructor takes either a `QString` as a filename or a `QIODevice*` as an input device, with the option to provide a filename.
 
-<hr>
+For the reading of integers, the following sizes are used:
 
-<h3 id="constructor-1">NaoFileReader::NaoFileReader(QString infile)</h1>
+Name|Size (in bytes)
+---:|---------------
+char|1
+short|2
+int|4
+long|8
+float|4
+double|8
 
-Constructs a NaoFileReader from the given input file.
+These sizes are identical for the `unsigned` variants.
 
-<br>
-
-<h3 id="constructor-2">NaoFileReader::NaoFileReader(QIODevice* device)</h1>
-
-Constructs a NaoFileReader from the given input device.
+A `string` is an array of `char`s up to and including the first `\0` character.
