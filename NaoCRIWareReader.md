@@ -80,7 +80,7 @@ This class provides utilities for reading CRIWare's CPK format
 				<td>Returns <code>true</code> if the file is a CPK archive. If this returns false it's a USM video file</td>
 			</tr>
 			<tr>
-				<td align="right">const QVector<EmbeddedFile>&</td>
+				<td align="right">const QVector&lt;EmbeddedFile&gt;&</td>
 				<td>getFiles() const</td>
 				<td>Returns a <code>QVector</code> containing all found files</td>
 			</tr>
