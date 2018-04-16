@@ -89,6 +89,11 @@ This class provides utilities for reading CRIWare's CPK format
 				<td>extractFileAt(qint64 index)</td>
 				<td>Reads (and decompresses if compressed) the file at index <code>index</code> in the vector returned by <code>getFiles()</code></td>
 			</tr>
+                        <tr>
+                                <td align="right">bool</td>
+                                <td>extractFileTo(qint64 index, QIODevice* device)</td>
+                                <td>Reads (and decompresses if applicable) the file at index <code>index</code> to the device <code>device</device>.</td>
+                        </tr>
 		</tbody>
 	</table>
 </details>
